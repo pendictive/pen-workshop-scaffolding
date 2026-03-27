@@ -1,0 +1,17 @@
+{
+  "name": "Task Manager",
+  "ver": "0.1",
+  "description": "A simple task manager",
+  "main": "src/main.ts",
+  "scripts": {
+    "start": "vite",
+    "build-prod": "tsc && vite build",
+    "preview site": "vite preview"
+  },
+  "dependencies": {
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "@types/node": "^22.0.0"
+  },
+  "license": "MIT"
+}
